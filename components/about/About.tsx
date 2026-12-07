@@ -1,7 +1,9 @@
-import { Heading, Motion, Words as WordsInline } from "../animations/Reveal";
+import { Heading, Motion, Words as WordsInline }
+ from "../animations/Reveal";
+ import { asset } from "@/lib/utils/asset";
 
 /* eslint-disable @next/next/no-img-element */
-const Img = ({ name, alt, ratio }: { name: string; alt: string; ratio: string }) => <img src={`/images/${name}.jpg`} alt={alt} loading="lazy" className={`w-full object-cover ${ratio}`} />;
+const Img = ({ name, alt, ratio }: { name: string; alt: string; ratio: string }) => <img src={asset(`/images/${name}.jpg`)} alt={alt} loading="lazy" className={`w-full object-cover ${ratio}`} />;
 
 export function About() {
   return (

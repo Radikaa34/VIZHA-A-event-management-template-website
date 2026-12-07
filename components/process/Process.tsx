@@ -3,8 +3,9 @@
 import { useRef } from "react";
 import { gsap, ScrollTrigger, useIsoLayoutEffect } from "@/lib/animations/gsap";
 import { PROCESS } from "@/lib/content/site";
+import { asset } from "@/lib/utils/asset";
 
-const pic = (n: string, cls: string, alt = "") => <img src={`/images/${n}.jpg`} alt={alt} loading="lazy" className={`object-cover ${cls}`} />;
+const pic = (n: string, cls: string, alt = "") => <img src={asset(`/images/${n}.jpg`)} alt={alt} loading="lazy" className={`object-cover ${cls}`} />;
 
 function Visual({ i }: { i: number }) {
   if (i === 0) return (

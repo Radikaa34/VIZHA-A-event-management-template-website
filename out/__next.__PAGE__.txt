@@ -1,0 +1,49 @@
+1:"$Sreact.fragment"
+2:"/VIZHA-A-event-management-template-website/_next/static/chunks/3kd0gwfm-w7nu.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+8:"/VIZHA-A-event-management-template-website/_next/static/chunks/0m5cf25utottk.js"
+9:"/VIZHA-A-event-management-template-website/_next/static/chunks/3200wcfx0jpem.js"
+a:I[50551,["$2","$8","$9"],"Loader"]
+b:I[48500,["$2","$8","$9"],"SmoothScroll"]
+c:I[23734,["$2","$8","$9"],"Cursor"]
+d:I[42278,["$2","$8","$9"],"Nav"]
+e:I[23527,["$2","$8","$9"],"StageExperience"]
+f:I[81949,["$2","$8","$9"],"Services"]
+10:I[13421,["$2","$8","$9"],"Heading"]
+11:I[13421,["$2","$8","$9"],"Motion"]
+12:I[13421,["$2","$8","$9"],"Words"]
+20:"ViewportBoundary"
+21:I[97367,["$2"],"$20"]
+22:"MetadataBoundary"
+23:I[97367,["$2"],"$22"]
+24:"$Sreact.suspense"
+:HL["/VIZHA-A-event-management-template-website/_next/static/chunks/1pdra08tbqtm6.css","style"]
+6:X
+7:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","$La",null,{}],["$","$Lb",null,{}],["$","$Lc",null,{}],["$","$Ld",null,{}],["$","main",null,{"children":[["$","$Le",null,{}],["$","$Lf",null,{}],["$","section",null,{"id":"about","className":"overflow-hidden bg-ivory px-6 py-28 text-charcoal md:px-14 md:py-44","children":[["$","p",null,{"className":"eyebrow mb-8","children":"The art of creating moments"}],["$","$L10",null,{"text":"We believe the smallest details create the biggest memories.","className":"max-w-6xl text-[clamp(2.6rem,7.4vw,7.4rem)]"}],["$","div",null,{"className":"mt-20 grid gap-y-14 md:mt-32 md:grid-cols-12","children":[["$","$L11",null,{"fx":"clip-up","className":"md:col-span-7","children":["$","img",null,{"src":"/VIZHA-A-event-management-template-website/images/shot-florals.jpg","alt":"Close view of a floral installation","loading":"lazy","className":"w-full object-cover aspect-[4/5] md:aspect-[5/6]"}]}],["$","div",null,{"className":"md:col-span-4 md:col-start-9 md:pt-40","children":[["$","$L11",null,{"fx":"words","children":["$","p",null,{"className":"font-serif text-3xl italic leading-snug","children":["$","$L12",null,{"text":"A celebration is not a set. It is a room where people feel something."}]}]}],["$","$L11",null,{"fx":"line","className":"my-8 h-px bg-gold"}],["$","p",null,{"className":"leading-relaxed text-charcoal/70","children":"VIZHA designs, plans and produces events end to end. We draw every stage before we build it, light it for the faces in the room rather than the camera alone, and keep one team responsible from first sketch to final strike."}],["$","$L11",null,{"fx":"parallax","speed":90,"className":"relative z-10 mt-16 md:-ml-48","children":["$","$L11",null,{"fx":"clip-iris","children":["$","img",null,{"src":"/VIZHA-A-event-management-template-website/images/shot-table.jpg","alt":"Candlelit table with gold chairs","loading":"lazy","className":"w-full object-cover aspect-[4/3]"}]}]}]]}],["$","$L11",null,{"fx":"parallax","speed":50,"className":"md:col-span-8 md:col-start-3 md:-mt-10","children":["$","$L11",null,{"fx":"clip-side","children":["$","img",null,{"src":"/VIZHA-A-event-management-template-website/images/shot-chandelier.jpg","alt":"Crystal chandelier above a decorated stage","loading":"lazy","className":"w-full object-cover aspect-[16/9]"}]}]}]]}],["$","dl",null,{"className":"mt-28 grid gap-10 md:grid-cols-3","children":[["$","div","Story",{"style":{"marginTop":"0rem"},"children":[["$","$L11",null,{"fx":"line","className":"mb-5 h-px bg-charcoal/30"}],["$","dt",null,{"className":"font-serif text-5xl","children":"Story"}],["$","dd",null,{"className":"mt-3 max-w-xs text-sm text-charcoal/70","children":"Every brief begins with your people and what matters to them."}]]}],["$","div","Craft",{"style":{"marginTop":"3rem"},"children":["$L13","$L14","$L15"]}],"$L16"]}]]}],"$L17","$L18","$L19","$L1a"]}],"$L1b"],["$L1c","$L1d"],"$L1e"]}],"p":"$@1f","v":null,"s":"$6"}}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/VIZHA-A-event-management-template-website/_next/static/chunks/1pdra08tbqtm6.css","precedence":"next"}],["$","script","script-0",{"src":"/VIZHA-A-event-management-template-website/_next/static/chunks/3kd0gwfm-w7nu.js","async":true}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]]}],"p":"$@5","v":null,"s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L21",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#171615"}]]}],["$","$L23",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$24",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"VIZHA Events — Every celebration has a story"}],["$","meta","1",{"name":"description","content":"Premium event design, planning and production."}]]}]}],null]}],null]}],"p":"$@25","v":null,"s":"$6"}},"u":"$@26","b":"SaPiyiX3pX81LbyFkcgDz"}
+27:I[29973,["$2","$8","$9"],"Process"]
+28:I[40012,["$2","$8","$9"],"Portfolio"]
+29:I[34920,["$2","$8","$9"],"Testimonials"]
+2a:I[34145,["$2","$8","$9"],"Contact"]
+2b:I[43665,["$2","$8","$9"],"Footer"]
+2c:I[97367,["$2"],"OutletBoundary"]
+13:["$","$L11",null,{"fx":"line","className":"mb-5 h-px bg-charcoal/30"}]
+14:["$","dt",null,{"className":"font-serif text-5xl","children":"Craft"}]
+15:["$","dd",null,{"className":"mt-3 max-w-xs text-sm text-charcoal/70","children":"Materials, proportion and light, resolved before the truck is loaded."}]
+16:["$","div","Calm",{"style":{"marginTop":"6rem"},"children":[["$","$L11",null,{"fx":"line","className":"mb-5 h-px bg-charcoal/30"}],["$","dt",null,{"className":"font-serif text-5xl","children":"Calm"}],["$","dd",null,{"className":"mt-3 max-w-xs text-sm text-charcoal/70","children":"A written run-of-show, named owners, and no surprises on the day."}]]}]
+17:["$","$L27",null,{}]
+18:["$","$L28",null,{}]
+19:["$","$L29",null,{}]
+1a:["$","$L2a",null,{}]
+1b:["$","$L2b",null,{}]
+1c:["$","script","script-0",{"src":"/VIZHA-A-event-management-template-website/_next/static/chunks/0m5cf25utottk.js","async":true}]
+1d:["$","script","script-1",{"src":"/VIZHA-A-event-management-template-website/_next/static/chunks/3200wcfx0jpem.js","async":true}]
+1e:["$","$L2c",null,{"children":["$","$24",null,{"name":"Next.MetadataOutlet","children":"$@2d"}]}]
+6:300
+2d:null
+26:true
+6:C
+5:"$undefined"
+25:"$undefined"
+1f:"$undefined"

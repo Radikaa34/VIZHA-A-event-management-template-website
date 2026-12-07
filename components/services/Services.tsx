@@ -6,6 +6,7 @@ import { SERVICES } from "@/lib/content/site";
 import { useCaps } from "@/lib/utils/capabilities";
 import { clamp, smooth } from "@/lib/utils/math";
 import { Heading } from "../animations/Reveal";
+import { asset } from "@/lib/utils/asset"
 
 const ServiceCanvas = dynamic(() => import("./ServiceCanvas"), { ssr: false });
 
@@ -88,7 +89,7 @@ function ServiceStill({ s, flip }: { s: (typeof SERVICES)[number]; flip: boolean
   return (
     <article ref={ref} className="mb-24">
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={`/images/service-${s.id}.jpg`} alt={`${s.title} stage setup`} loading="lazy" className="aspect-[4/3] w-full object-cover md:aspect-[16/9]" />
+      <img src={asset(`/images/service-${s.id}.jpg`)} alt={`${s.title} stage setup`} loading="lazy" className="aspect-[4/3] w-full object-cover md:aspect-[16/9]" />
       <div className={`px-6 pt-6 md:w-1/2 md:px-14 ${flip ? "md:ml-auto" : ""}`}><span className="eyebrow">{s.n}</span><h3 className="font-serif text-5xl">{s.title}</h3><p className="mt-3 text-champagne">{s.line}</p><p className="mt-3 text-sm text-white/60">{s.points.join(" · ")}</p></div>
     </article>
   );

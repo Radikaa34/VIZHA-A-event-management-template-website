@@ -4,6 +4,7 @@ import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { ArrowLeft, ArrowRight } from "lucide-react";
 import { QUOTES } from "@/lib/content/site";
+import { asset } from "@/lib/utils/asset";
 
 export function Testimonials() {
   const [i, set] = useState(0);
@@ -25,8 +26,8 @@ export function Testimonials() {
           <div className="mt-8 flex gap-3">{[[-1, ArrowLeft, "Previous"], [1, ArrowRight, "Next"]].map(([d, Icon, label]) => { const I = Icon as typeof ArrowLeft; return <button key={label as string} aria-label={`${label} testimonial`} onClick={() => go(d as number)} className="btn !p-4"><I size={18} /></button>; })}</div>
         </div>
         <div className="relative mx-auto aspect-[4/5] w-full max-w-md">
-          <img src={`/images/${next.img}.jpg`} alt="" loading="lazy" className="absolute -right-3 -top-6 h-3/5 w-3/5 object-cover opacity-70 md:-right-8" />
-          <AnimatePresence><motion.img key={q.img} src={`/images/${q.img}.jpg`} alt={`${q.what} detail`} className="absolute bottom-0 left-0 h-[82%] w-[82%] object-cover shadow-2xl" initial={{ clipPath: "inset(100% 0 0 0)" }} animate={{ clipPath: "inset(0% 0 0 0)" }} exit={{ opacity: 0 }} transition={{ duration: 1, ease: [0.76, 0, 0.24, 1] }} /></AnimatePresence>
+          <img src={asset(`/images/${next.img}.jpg`)} alt="" loading="lazy" className="absolute -right-3 -top-6 h-3/5 w-3/5 object-cover opacity-70 md:-right-8" />
+          <AnimatePresence><motion.img key={q.img} src={asset(`/images/${q.img}.jpg`)} alt={`${q.what} detail`} className="absolute bottom-0 left-0 h-[82%] w-[82%] object-cover shadow-2xl" initial={{ clipPath: "inset(100% 0 0 0)" }} animate={{ clipPath: "inset(0% 0 0 0)" }} exit={{ opacity: 0 }} transition={{ duration: 1, ease: [0.76, 0, 0.24, 1] }} /></AnimatePresence>
         </div>
       </div>
     </section>

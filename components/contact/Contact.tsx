@@ -6,6 +6,7 @@ import { gsap, useIsoLayoutEffect } from "@/lib/animations/gsap";
 import { EMPTY, submitEnquiry, validate, type Enquiry } from "@/lib/content/enquiry";
 import { Heading } from "../animations/Reveal";
 import { scrollToId } from "../animations/SmoothScroll";
+import { asset } from "@/lib/utils/asset";
 
 const FIELDS: { k: keyof Enquiry; label: string; type?: string; auto?: string; options?: string[] }[] = [
   { k: "name", label: "Name", auto: "name" }, { k: "email", label: "Email", type: "email", auto: "email" },
@@ -52,7 +53,7 @@ export function Contact() {
     <section ref={root} id="contact" className="bg-[#0b0a09]">
       <div className="scene relative h-[200svh] motion-reduce:h-[100svh]">
         <div className="venue sticky top-0 h-[100svh] overflow-hidden">
-          <img src="/images/shot-hero.jpg" alt="An illuminated event venue" loading="lazy" className="h-full w-full object-cover" />
+          <img src={asset("/images/shot-hero.jpg")} alt="An illuminated event venue" loading="lazy" className="h-full w-full object-cover" />
           <div className="dim absolute inset-0 bg-black opacity-50" />
           <div className="absolute inset-0 flex flex-col items-center justify-center px-6 text-center">
             <Heading text="Let's create something unforgettable." className="max-w-5xl text-[clamp(2.8rem,8vw,8rem)] drop-shadow-[0_4px_30px_#000]" />
